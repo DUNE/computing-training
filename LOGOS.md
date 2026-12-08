@@ -2,6 +2,8 @@
 
 The cards show each project's own logo, so a reader can spot a familiar tool at a glance. The logos are trademarks of their projects and are used here only to link to their lessons. Most were taken from the [HSF Training Center](https://github.com/hsf-training/training-center/tree/main/src/images) (MIT licence), which uses them the same way.
 
+The two composite images (`phlex-first-steps.svg`, `form-tutorial.svg`) place each logo unaltered, in its own colours and proportions, beside the others. They show which tools a tutorial uses and do not imply that any of these projects sponsors or endorses the tutorial.
+
 | File | Used for | Source |
 |---|---|---|
 | `apptainer-logo.svg` | Containers with Apptainer | <https://apptainer.org/apptainer.svg> |
@@ -22,9 +24,11 @@ The cards show each project's own logo, so a reader can spot a familiar tool at 
 | `metacat-logo.png` | Data Catalog (MetaCat) | [fermitools/metacat](https://github.com/fermitools/metacat/blob/main/webserver/static/images/logo.png) web server |
 | `ml-hep.svg` | Deep learning for HEP | HSF Training Center |
 | `ndlar-2x2-logo.png` | ndlar_flow | [DUNE/ndlar_flow](https://github.com/DUNE/ndlar_flow/tree/main/event_display/interactive_event_display/assets) event display |
-| `phlex-logo.svg` | DUNE Phlex Project, Phlex examples | [Framework-R-D/phlex-design](https://github.com/Framework-R-D/phlex-design/blob/main/doc/phlex-logo.svg) |
+| `form-tutorial.svg` | FORM tutorial | Composite of `phlex-logo.svg`, `root-logo.svg` and the HDF5 mark ([HDFGroup/hdf5](https://github.com/HDFGroup/hdf5/blob/develop/docs/doxygen/img/HDF5.png) `docs/doxygen/img/HDF5.png`, scaled to 480 px and embedded), with read/write arrows and a dashed slot for other formats, drawn for this site. FORM writes ROOT today; HDF5 is planned |
+| `phlex-first-steps.svg` | Phlex first steps | Composite of `phlex-logo.svg`, the Jupyter logomark ([jupyter/design](https://github.com/jupyter/design/tree/main/logos/Logo%20Mark), BSD-3-Clause) and the Lucide `footprints` icon ([lucide.dev](https://lucide.dev/icons/footprints), ISC) |
+| `phlex-logo.svg` | DUNE Phlex Project, Phlex user guide, Phlex examples | [Framework-R-D/phlex-design](https://github.com/Framework-R-D/phlex-design/blob/main/doc/phlex-logo.svg) |
 | `python-logo.svg` | Programming with Python | HSF Training Center |
-| `root-logo.svg` | ROOT | [root.cern logo page](https://root.cern/about/logos/) |
+| `root-logo.svg` | ROOT, FORM tutorial | [root.cern logo page](https://root.cern/about/logos/). ROOT logo by CERN, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | `scikithep-logo.svg` | Scikit-HEP | HSF Training Center |
 | `spack-logo.svg` | DUNE Spack Project | [spack/spack](https://github.com/spack/spack/tree/develop/share/spack/logo) |
 | `ssh-icon.svg` | SSH | HSF Training Center |

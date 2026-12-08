@@ -150,6 +150,34 @@ sections:
         description: >-
           Workflow reference and conventions for moving DUNE code from art to
           the Phlex framework.
+      - title: Phlex user guide
+        logo: phlex-logo.svg
+        url: https://framework-r-d.github.io/phlex/
+        repo: https://github.com/Framework-R-D/phlex
+        provider: dune
+        level: intermediate
+        description: >-
+          The Phlex developers' guide and API reference: stages, configuration,
+          sources, unfolds and concurrency.
+      - title: Phlex first steps
+        logo: phlex-first-steps.svg
+        url: https://github.com/gavinsdavies/phlex-first-steps
+        repo: https://github.com/gavinsdavies/phlex-first-steps
+        provider: dune
+        level: beginner
+        status: beta
+        description: >-
+          Jupyter notebooks from the IISc 2026 workshop: build and run the Phlex
+          examples, then a deep dive with plugins and a mock analysis.
+      - title: FORM tutorial
+        logo: form-tutorial.svg
+        url: https://github.com/aolivier23/form-tutorial-2026
+        repo: https://github.com/aolivier23/form-tutorial-2026
+        provider: dune
+        level: intermediate
+        status: beta
+        description: >-
+          Write and read data products with FORM, the Phlex I/O system.
 
   - id: physics
     title: Physics and analysis
